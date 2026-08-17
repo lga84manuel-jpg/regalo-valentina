@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0d0b12">
+<meta name="description" content="Regalo digital de cumpleaños para Valentina Yamilet — 18 años, con SUGA (BTS).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%230d0b12'/%3E%3Ccircle cx='50' cy='50' r='34' fill='%23a78bc9'/%3E%3Ccircle cx='50' cy='50' r='12' fill='%230d0b12'/%3E%3C/svg%3E">
+<title>Feliz Cumpleaños, Valentina Yamilet</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<div id="stars" aria-hidden="true"></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<div class="moon" aria-hidden="true"></div>
+<div class="vinyl" aria-hidden="true"></div>
+<div class="cat" aria-hidden="true"></div>
+
+<main class="wrapper">
+  <section class="card">
+    <p class="eyebrow">SUGA Presenta</p>
+    <p class="eyebrow-sub">Daegu &middot; Min Yoongi</p>
+
+    <h1>Feliz Cumplea&ntilde;os<br><em>Valentina Yamilet</em></h1>
+
+    <span class="pill">Mayor&iacute;a de edad desbloqueada &middot; 18</span>
+
+    <blockquote class="quote">
+      &ldquo;Tus errores no son fracasos: son acordes que todav&iacute;a est&aacute;n aprendiendo
+      a sonar en tu canci&oacute;n. Segu&iacute; escribi&eacute;ndola, que el mundo est&aacute; por escucharla.&rdquo;
+      <footer>&mdash; inspirado en la filosof&iacute;a de Yoongi</footer>
+    </blockquote>
+
+    <p class="message">
+      Valentina, hoy no solo cumpl&iacute;s 18: estren&aacute;s el derecho a elegir tu propio camino,
+      tus propios silencios y tus propios aplausos. Que este a&ntilde;o tenga la calma de Daegu
+      por la noche y la fuerza de Agust D sobre el escenario. So&ntilde;&aacute; alto, cuid&aacute; tu coraz&oacute;n
+      y nunca dejes de escribir tu propia melod&iacute;a.
+    </p>
+
+    <p class="signature">
+      Con todo mi Borahae &hearts;
+      <small>I purple you</small>
+    </p>
+
+    <div class="player">
+      <p class="player-label">Escuchando: Daechwita &middot; Agust D</p>
+      <button id="audioToggle" class="beat-toggle" type="button" aria-pressed="false">
+        <span class="beat-icon" aria-hidden="true"></span>
+        <span id="audioStatus">En pausa</span>
+      </button>
+      <audio id="audio" src="daechwita.mp3" preload="auto" loop></audio>
+      <a class="yt-open" href="https://www.youtube.com/watch?v=qGjAWJ2zWWI" target="_blank" rel="noopener">Escuchar Daechwita real en YouTube &nearr;</a>
+    </div>
+  </section>
+
+  <footer>Hecho con <span>&hearts;</span> para Valentina &middot; 18&deg; cumplea&ntilde;os</footer>
+</main>
+
+<div id="overlay" class="overlay" role="dialog" aria-modal="true" aria-label="Bienvenida">
+  <div class="overlay-inner">
+    <p class="overlay-eyebrow">SUGA Presenta</p>
+    <h2 class="overlay-title">Un regalo musical<br>para Valentina Yamilet</h2>
+    <p class="overlay-copy">Activ&aacute; el sonido y abr&iacute; tu sorpresa.</p>
+    <button id="openGift" class="overlay-btn" type="button">Abrir mi regalo &#127873;</button>
+  </div>
+</div>
+
+</body>
+</html>
